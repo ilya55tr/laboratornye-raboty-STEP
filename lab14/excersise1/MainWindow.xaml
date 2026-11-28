@@ -12,7 +12,7 @@
                 <ControlTemplate TargetType="{x:Type Button}">
                     <Border BorderThickness="4" 
                             BorderBrush="Red"
-                            Background="{Binding Path=Background, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}">
+                            Background="{TemplateBinding Background}">
                         <ContentPresenter Content="{Binding Path=Content, RelativeSource={RelativeSource FindAncestor, AncestorType={x:Type Button}}}" 
                                       VerticalAlignment="Center" 
                                       HorizontalAlignment="Center">

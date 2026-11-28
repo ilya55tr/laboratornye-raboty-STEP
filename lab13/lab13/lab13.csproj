@@ -14,6 +14,11 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <Compile Update="Properties\Settings.Designer.cs">
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
   </ItemGroup>
 
   <ItemGroup>
@@ -24,8 +29,28 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Remove="Resources\avatar_default_female.png" />
+    <None Remove="Resources\avatar_default_male.png" />
+    <None Remove="Resources\Exercises-Card-3.png" />
     <None Remove="Resources\images.png" />
+    <Resource Include="Resources\avatar_default_female.png" />
+    <Resource Include="Resources\avatar_default_male.png" />
+    <Resource Include="Resources\Exercises-Card-3.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Resources\images.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Drawing.Common" Version="8.0.*" />
+    <PackageReference Include="System.Resources.Extensions" Version="8.0.*" />
   </ItemGroup>
 
 </Project>

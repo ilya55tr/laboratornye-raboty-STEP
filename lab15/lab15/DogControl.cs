@@ -22,9 +22,40 @@ namespace lab15
             }
         }
 
-        public string Breed { get; set; }
-        public string Description {  get; set; }
-        public ImageSource Image { get; set; }
+        public string Breed 
+        { 
+            get 
+            {
+                return (string)GetValue(BreedProperty);
+            } 
+            set
+            {
+                SetValue(BreedProperty, value);
+            }
+        }
+        public string Description 
+        {
+            get
+            {
+                return (string)GetValue(BreedProperty);
+            }
+            set
+            {
+                SetValue(BreedProperty, value);
+            }
+        }
+        public ImageSource Image 
+        {
+            get
+            {
+                return (ImageSource)GetValue(ImageProperty);
+            }
+            set
+            {
+                SetValue(ImageProperty, value);
+            }
+
+        }
 
         public static readonly DependencyProperty DogNameProperty;
         public static readonly DependencyProperty BreedProperty;

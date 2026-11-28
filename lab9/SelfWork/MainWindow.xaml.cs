@@ -27,9 +27,11 @@ namespace SelfWork
         {
             if (client.FullName == "" ||
                 client.PassportSeries == "" ||
-                client.PassportNumber == "")
+                client.PassportNumber == "" || 
+                !client.PassportNumber.All(char.IsDigit)||
+                !client.PassportSeries.All(char.IsDigit))
             {
-                MessageBox.Show("Заполните все поля", 
+                MessageBox.Show("Заполните все поля или \nпроверьте корректность введенных данных\n(Серия или номер)", 
                     "Ошибка",
                     MessageBoxButton.OK,
                     MessageBoxImage.Warning);
@@ -37,8 +39,8 @@ namespace SelfWork
                 return;
             }
 
-            ClientInfoWindow infoWindow= new ClientInfoWindow(client);
-            infoWindow.Owner = this;
+            ClientInfoWindow infoWindow= new ClientInfoWindow();
+            infoWindow.DataContext = this.DataContext;
             infoWindow.ShowDialog();
         }
     }

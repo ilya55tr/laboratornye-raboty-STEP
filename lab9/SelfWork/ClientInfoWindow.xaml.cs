@@ -19,10 +19,10 @@ namespace SelfWork
     /// </summary>
     public partial class ClientInfoWindow : Window
     {
-        public ClientInfoWindow(Client client)
+        public ClientInfoWindow()
         {
             InitializeComponent();
-            DataContext = client;
+            
         }
     }
 }

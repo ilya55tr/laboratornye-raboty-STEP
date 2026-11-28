@@ -35,6 +35,7 @@ namespace lab12
             _watcher.Created += Fsw_Created;
             _watcher.Deleted += Fsw_Deleted;
             _watcher.Renamed += Fsw_Renamed;
+            _watcher.Changed += Fsw_Renamed;
             _watcher.EnableRaisingEvents = true;
         }
 

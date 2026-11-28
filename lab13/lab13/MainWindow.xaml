@@ -9,7 +9,7 @@
         </Grid.RowDefinitions>
 
         <StackPanel Orientation="Horizontal">
-            <Image Source="Resources/images.png" Width="48" Height="48" Margin="0,0,15,0"/>
+            <Image Source="/Resources/avatar_default_male.png" Width="48" Height="48" Margin="0,0,15,0"/>
             <Button Content="Открыть изображение"
                     Padding="12,6"
                     VerticalAlignment="Center"
