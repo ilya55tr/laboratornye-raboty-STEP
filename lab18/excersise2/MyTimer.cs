@@ -27,6 +27,8 @@ namespace excersise2
         }
 
         private DateTime start;
+
+        private TimeSpan stopTime;
         private DispatcherTimer timer;
         public MyTimer()
         {
@@ -34,7 +36,7 @@ namespace excersise2
             timer.Interval = TimeSpan.FromMilliseconds(1);
             timer.Tick += (s, e) =>
             {
-                TimeSpan = DateTime.Now - start;
+                TimeSpan = stopTime + (DateTime.Now - start);
             };
         }
 
@@ -47,13 +49,16 @@ namespace excersise2
         public void Reset()
         {
             TimeSpan = TimeSpan.Zero;
+            stopTime = TimeSpan.Zero;
         }
 
         public void Stop()
         {
-            timer.Stop();
+            if (timer.IsEnabled)
+            {
+                stopTime += DateTime.Now - start;
+                timer.Stop();
+            }
         }
-
-
     }
 }

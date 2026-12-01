@@ -28,7 +28,8 @@ namespace lab18
             double maxX = Math.Max(0, Canvas.ActualWidth - button.ActualWidth);
             double maxY = Math.Max(0, Canvas.ActualHeight - button.ActualHeight);
 
-            Duration duration = TimeSpan.FromMilliseconds(300);
+            Duration duration = TimeSpan.FromMilliseconds(200);
+
             DoubleAnimation animationHorizontal = new DoubleAnimation(Random.Shared.NextDouble() * maxX, duration);
             button.BeginAnimation(Canvas.LeftProperty, animationHorizontal);
 
